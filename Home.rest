@@ -9,9 +9,7 @@ resulting in significantly higher performance. Many of these blocks
 duplicate functionality provided in `PothosBlocks`_ and `PothosComms`_
 and can be dropped in-place to increase a topology's performance.
 
-.. content:: PothosGPU Table of Contents
-
-* `Hardware Configuration`
+* `Hardware Configuration`_
 
 .. _`HardwareConfiguration`: https://github.com/pothosware/PothosGPU/wiki/HardwareConfiguration
 
