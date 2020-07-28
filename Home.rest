@@ -2,17 +2,12 @@
 Pothos GPU toolkit
 =====================================================================
 
-The Pothos OpenCL toolkit is a component of the `Pothos data-flow framework`_.
-This toolkit wraps Pothos Blocks around the `ArrayFire`_ API, which provides
-heavily optimized implementations of various operations, described below.
-
-README: https://github.com/pothosware/PothosGPU/blob/master/README.md
-
-=====================================================================
-Installation
-=====================================================================
-
-TODO
+The Pothos GPU toolkit is a component of the `Pothos data-flow framework`_.
+This toolkit wraps Pothos blocks around the `ArrayFire`_ API, which offloads
+intensive processing onto a GPU, resulting in significantly higher performance.
+Many of these blocks duplicate functionality provided in `PothosBlocks_`
+and `PothosComms`_ and can be dropped in-place to increase a topology's
+performance.
 
 =====================================================================
 Functionality
@@ -45,4 +40,6 @@ Math
 TODO
 
 .. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
+.. _`PothosBlocks`: https://github.com/pothosware/PothosBlocks/wiki
+.. _`PothosComms`: https://github.com/pothosware/PothosComms/wiki
 .. _`ArrayFire`: https://github.com/arrayfire/arrayfire
