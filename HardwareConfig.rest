@@ -41,4 +41,4 @@ blocks, use PothosUtil as shown below::
 This information is also displayed in PothosFlow's System Configuration
 tab, as shown below:
 
-.. image:: https://raw.githubusercontent.com/wiki/pothoware/PothosGPU/images/PothosFlowSystemInfo.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosGPU/images/PothosFlowSystemInfo.png
