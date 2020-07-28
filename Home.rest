@@ -4,10 +4,10 @@ Pothos GPU toolkit
 
 The Pothos GPU toolkit is a component of the `Pothos data-flow framework`_.
 This toolkit wraps Pothos blocks around the `ArrayFire`_ API, which offloads
-intensive processing onto a GPU, resulting in significantly higher performance.
-Many of these blocks duplicate functionality provided in `PothosBlocks`_
-and `PothosComms`_ and can be dropped in-place to increase a topology's
-performance.
+intensive processing onto a GPU, allowing for increased parallelism and
+resulting in significantly higher performance. Many of these blocks
+duplicate functionality provided in `PothosBlocks`_ and `PothosComms`_
+and can be dropped in-place to increase a topology's performance.
 
 =====================================================================
 Functionality
@@ -36,6 +36,12 @@ TODO
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Math
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+TODO
+
+=====================================================================
+Benchmarks
+=====================================================================
 
 TODO
 
