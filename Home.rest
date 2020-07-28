@@ -11,7 +11,7 @@ and can be dropped in-place to increase a topology's performance.
 
 * `Hardware Configuration`_
 
-.. _`Hardware Configuration`: https://github.com/pothosware/PothosGPU/wiki/HardwareConfiguration
+.. _`Hardware Configuration`: https://github.com/pothosware/PothosGPU/wiki/HardwareConfig
 
 =====================================================================
 Functionality
