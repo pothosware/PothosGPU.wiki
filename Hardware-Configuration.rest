@@ -1,7 +1,3 @@
-=====================================================================
-Hardware Configuration
-=====================================================================
-
 PothosGPU blocks can be executed on any GPU or CPU connected to the
 host machine. Each block takes in the device name as an input parameter
 on construction.
