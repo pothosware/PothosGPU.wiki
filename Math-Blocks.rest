@@ -1,1 +1,8 @@
 PothosGPU provides the following blocks for various mathematical operations.
+
+==============  =================  ============  =====
+**Block Name**  **Registry Path**  **Replaces**  **Notes**
+--------------  -----------------  ------------  -----
+Absolute Value  /gpu/arith/abs     /comms/abs    N/A
+==============  =================  ============  =====
+
