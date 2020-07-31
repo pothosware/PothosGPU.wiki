@@ -12,16 +12,11 @@ and can be dropped in-place to increase a topology's performance.
 * `Hardware Configuration`_
 
 .. _`Hardware Configuration`: https://github.com/pothosware/PothosGPU/wiki/Hardware-Configuration
+.. _`Math Blocks`: https://github.com/pothosware/PothosGPU/wiki/Math-Blocks
 
 =====================================================================
 Functionality
 =====================================================================
-
-TODO
-
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-Math
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 TODO
 
