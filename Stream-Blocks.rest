@@ -1,0 +1,13 @@
+The following PothosGPU blocks can be dropped in as substitutes for existing PothosBlocks stream manipulation and tester blocks.
+
++---------------+------------------------------+---------------------------+-------------------------------------+
+|Block Name     |Block Registry Path           |Replaces                   |Notes                                |
++===============+==============================+===========================+=====================================+
+|Cast           |``/gpu/array/cast``           |``/blocks/convert``        |Requires both input and output DTypes|
++---------------+------------------------------+---------------------------+-------------------------------------+
+|Combine Complex|``/gpu/arith/combine_complex``|``/comms/combine_complex`` |                                     |
++---------------+------------------------------+---------------------------+-------------------------------------+
+|Split Complex  |``/gpu/arith/split_complex``  |``/comms/split_complex``   |                                     |
++---------------+------------------------------+---------------------------+-------------------------------------+
+|Constant Source|``/gpu/data/constant``        |``/blocks/constant_source``|                                     |
++---------------+------------------------------+---------------------------+-------------------------------------+
