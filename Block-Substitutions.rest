@@ -1,4 +1,8 @@
-The following PothosGPU blocks can be dropped in as substitutes for existing PothosBlocks and PothosComms math blocks.
+Many PothosGPU blocks are higher-performance duplicates of blocks in PothosBlocks and PothosCore. These tables list the blocks that can be replaced.
+
+=================================
+Arithmetic Blocks
+=================================
 
 +-----------------------+--------------------------+---------------------------+--------------------------------------------------+
 |Block Name             |Block Registry Path       |Replaces                   |Notes                                             |
@@ -11,24 +15,20 @@ The following PothosGPU blocks can be dropped in as substitutes for existing Pot
 +-----------------------+--------------------------+---------------------------+--------------------------------------------------+
 |Complex Conjugate      |``/gpu/arith/conjg``      |``/comms/conj``            |                                                  |
 +-----------------------+--------------------------+---------------------------+--------------------------------------------------+
-|Is Infinite?           |``/gpu/arith/isinf``      |``/blocks/isinf``          |                                                  |
-+-----------------------+--------------------------+---------------------------+--------------------------------------------------+
-|Is NaN?                |``/gpu/arith/isnan``      | ``/blocks/isnan``         |                                                  |
-+-----------------------+--------------------------+---------------------------+--------------------------------------------------+
-|Is Negative?           |``/gpu/arith/sign``       |``/blocks/isnegative``     |                                                  |
-+-----------------------+--------------------------+---------------------------+--------------------------------------------------+
 |Maximum                |``/gpu/arith/max``        |``/blocks/minmax``         |Only outputs maximum                              |
 +-----------------------+--------------------------+---------------------------+--------------------------------------------------+
 |Minimum                |``/gpu/arith/min``        |``/blocks/minmax``         |Only outputs minimum                              |
-+-----------------------+--------------------------+---------------------------+--------------------------------------------------+
-|Phase of Complex Number|``/gpu/arith/arg``        |``/comms/angle``           |                                                  |
 +-----------------------+--------------------------+---------------------------+--------------------------------------------------+
 |Arithmetic             |``/gpu/array/arithmetic`` |``/comms/arithmetic``      |                                                  |
 +-----------------------+--------------------------+---------------------------+--------------------------------------------------+
 |Scalar Arithmetic      |``/gpu/scalar/arithmetic``|``/comms/const_arithmetic``|Only supports constant as second operand          |
 +-----------------------+--------------------------+---------------------------+--------------------------------------------------+
+|Comparator             |``/gpu/array/comparator`` |``/comms/comparator``      |                                                  |
++-----------------------+--------------------------+---------------------------+--------------------------------------------------+
 
-The following PothosGPU blocks can be dropped in as substitutes for existing PothosBlocks stream manipulation and tester blocks.
+=================================
+Stream Blocks
+=================================
 
 +---------------+------------------------------+---------------------------+-------------------------------------+
 |Block Name     |Block Registry Path           |Replaces                   |Notes                                |
@@ -41,3 +41,32 @@ The following PothosGPU blocks can be dropped in as substitutes for existing Pot
 +---------------+------------------------------+---------------------------+-------------------------------------+
 |Constant Source|``/gpu/data/constant``        |``/blocks/constant_source``|                                     |
 +---------------+------------------------------+---------------------------+-------------------------------------+
+|Is Infinite?   |``/gpu/arith/isinf``          |``/blocks/isinf``          |                                     |
++---------------+------------------------------+---------------------------+-------------------------------------+
+|Is NaN?        |``/gpu/arith/isnan``          | ``/blocks/isnan``         |                                     |
++---------------+------------------------------+---------------------------+-------------------------------------+
+|Is Negative?   |``/gpu/arith/sign``           |``/blocks/isnegative``     |                                     |
++---------------+------------------------------+---------------------------+-------------------------------------+
+
+=================================
+Signal Blocks
+=================================
+
++----------+--------------------------+---------------------+--------------------------------------------+
+|Block Name|Block Registry Path       |Replaces             |Notes                                       |
++==========+==========================+=====================+============================================+
+|FFT       |``/gpu/signal/fft``       |``/comms/fft``       |                                            |
++----------+--------------------------+---------------------+--------------------------------------------+
+|FIR Filter|``/gpu/signal/fir_filter``|``/comms/fir_filter``|Can accept taps from ``/comms/fir_designer``|
++----------+--------------------------+---------------------+--------------------------------------------+
+|IIR Filter|``/gpu/signal/iir_filter``|``/comms/iir_filter``|Can accept taps from ``/comms/iir_designer``|
++----------+--------------------------+---------------------+--------------------------------------------+
+|Sinc      |``/gpu/signal/sinc``      |``/comms/sinc``      |                                            |
++----------+--------------------------+---------------------+--------------------------------------------+
+
+=================================
+Trigonometric Blocks
+=================================
+
+Each trigonometric block, listed under **/GPU/Trigonometry** in PothosFlow, correspond to options in PothosComms's
+``/comms/trigonometric``.
